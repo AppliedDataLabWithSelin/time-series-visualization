@@ -1,0 +1,1 @@
+Fetch G7 GDP (current US$) from the World Bank API, clean it, and plot it over time.
